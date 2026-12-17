@@ -1,3 +1,9 @@
+## Compatibility branch
+
+Lean 4.36.0 and the matching Mathlib are pinned for this build. The original
+proof assumptions and the earlier release at [the source commit](https://github.com/gpartin/LeanSchrodingerDerivation/tree/e3adb8dae55dc6b6a192ba1bfb391829d4f78d98) remain independent. This toolchain port introduces no physical model changes.
+Run `python scripts/verify_release.py` for the project checks.
+
 # LeanSchrodingerDerivation
 
 Public promotion of the staged c40 Lattice Field Medium Schrodinger program.
@@ -65,7 +71,7 @@ position-space PDE or a complete quantum theory.
 
 ## Verify
 
-From a clean checkout with Lean 4.33.1 and network access for the pinned
+From a clean checkout with Lean 4.36.0 and network access for the pinned
 Mathlib dependency:
 
 ```powershell
