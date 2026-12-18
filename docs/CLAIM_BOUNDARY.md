@@ -45,3 +45,7 @@ extension, Born's rule, or a complete quantum theory.
 The promoted definitions file contains the declarations required by the
 thirteen public stages. The public closeout is still a scoped formal
 derivation, not an experimental validation or a complete quantum theory.
+
+## Downstream free packet results
+
+[SchrodingerPackets](../Packets/README.md) now discharges the Stage 2 input for the positive free C19 spectrum at mass 19 with spectral momentum. It also gives the pointwise finite-mode limit, the native equation for that limiting sum and a finite-time phase bound. The Stage 2 statement still takes a hypothesis for general inputs. The extension makes no claim about arbitrary data or a dynamically varying potential.

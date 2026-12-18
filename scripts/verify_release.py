@@ -20,6 +20,7 @@ def run(*command: str) -> str:
         cwd=ROOT,
         check=True,
         text=True,
+        encoding="utf8",
         stdout=subprocess.PIPE,
         stderr=subprocess.STDOUT,
     )
@@ -58,10 +59,15 @@ def main() -> int:
     report = run("lake", "env", "lean", "SchrodingerFormal/PublicationAudit.lean")
     if "sorryAx" in report:
         raise SystemExit("Publication theorem depends on sorryAx")
+    packets = ROOT / "Packets"
+    lake = ["lake"]
+    if (packets / ".lake/package-overrides.json").is_file():
+        lake.append("--packages=.lake/package-overrides.json")
+    subprocess.run(lake + ["build", "SchrodingerPackets"], cwd=packets, check=True)
+    subprocess.run(lake + ["env", "lean", "Audit.lean"], cwd=packets, check=True)
     print("SCHRODINGER_RELEASE_VERIFICATION_PASS")
     return 0
 
 
 if __name__ == "__main__":
     raise SystemExit(main())
-
