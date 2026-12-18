@@ -49,3 +49,9 @@ derivation, not an experimental validation or a complete quantum theory.
 ## Downstream free packet results
 
 [SchrodingerPackets](../Packets/README.md) now discharges the Stage 2 input for the positive free C19 spectrum at mass 19 with spectral momentum. It also gives the pointwise finite-mode limit, the native equation for that limiting sum and a finite-time phase bound. The Stage 2 statement still takes a hypothesis for general inputs. The extension makes no claim about arbitrary data or a dynamically varying potential.
+
+## Infinite spectral series
+
+`summableModes` and `reconstruct` use Mathlib's dominated convergence theorem for series and the single-mode specialization of `packet`. Absolute summability of the complex amplitudes suffices for pointwise convergence of the scaled rest envelope to a position-space series at every fixed spacetime point. The theorem checks summability on both sides.
+
+`infiniteEquation` proves that the limiting series solves the classical free Schrödinger equation with coefficient 6/19. In addition to absolute summability it requires summable amplitudes weighted by absolute frequency and by the first and second absolute moments of each momentum component. These conditions on the input justify differentiating the series with Mathlib's `hasDerivAt_tsum`. This covers infinite spectra in that class. There is no claim that every square-integrable initial state admits this expansion or these derivatives.

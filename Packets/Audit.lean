@@ -9,6 +9,13 @@ import SchrodingerPackets
 #check SchrodingerPackets.bandBound
 #print axioms SchrodingerPackets.bandBound
 
+#check SchrodingerPackets.summableModes
+#print axioms SchrodingerPackets.summableModes
+#check SchrodingerPackets.reconstruct
+#print axioms SchrodingerPackets.reconstruct
+#check SchrodingerPackets.infiniteEquation
+#print axioms SchrodingerPackets.infiniteEquation
+
 -- Audit every declaration in the downstream module, including unused helpers.
 open Lean Elab Command in
 run_cmd do

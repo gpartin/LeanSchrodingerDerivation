@@ -6,7 +6,7 @@ Run `python scripts/verify_release.py` for the project checks.
 
 # LeanSchrodingerDerivation
 
-The [packet library](Packets/SchrodingerPackets.lean) now supplies the original mass-shell input on the positive free C19 branch at native mass 19, proves a finite-sum Schrödinger limit and controls phase accumulation for bounded bands. [Assumptions, dependencies and verification](Packets/README.md).
+The [packet library](Packets/SchrodingerPackets.lean) now supplies the original mass-shell input on the positive free C19 branch at native mass 19, proves finite and absolutely summable spectral limits, proves the equation under derivative moment bounds and controls phase accumulation for bounded bands. [Assumptions, dependencies and verification](Packets/README.md).
 
 Public promotion of the staged c40 Lattice Field Medium Schrodinger program.
 
