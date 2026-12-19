@@ -1,0 +1,26 @@
+name = "SchrodingerPackets"
+defaultTargets = ["SchrodingerPackets"]
+packagesDir = "../.lake/packages"
+
+[[lean_lib]]
+name = "SchrodingerPackets"
+
+[[require]]
+name = "LeanLorentzInvariance"
+git = "https://github.com/gpartin/LeanLorentzInvariance.git"
+rev = "30e72d0c6faf72ab2dbebbf6e42c11bc5113acc3"
+
+[[require]]
+name = "LeanKleinGordonDerivation"
+git = "https://github.com/gpartin/LeanKleinGordonDerivation.git"
+rev = "f9d90a57d891ddec4bdc9008cab667f95ed7ff86"
+
+[[require]]
+name = "LeanDiracDerivation"
+git = "https://github.com/gpartin/LeanDiracDerivation.git"
+rev = "ea8060a4994a36c8b0f7c457f859759a680bc1de"
+
+# The current parent supplies the owner library, including any transitive request for it.
+[[require]]
+name = "LeanSchrodingerDerivation"
+path = ".."
