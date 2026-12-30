@@ -8,17 +8,17 @@ name = "SchrodingerPackets"
 [[require]]
 name = "LeanLorentzInvariance"
 git = "https://github.com/gpartin/LeanLorentzInvariance.git"
-rev = "a2e49997be331b41ea31d08fc477d0e92ce9084f"
+rev = "c601c757b6436322ff9881bc6328de253f3f510f"
 
 [[require]]
 name = "LeanKleinGordonDerivation"
 git = "https://github.com/gpartin/LeanKleinGordonDerivation.git"
-rev = "4b998de2fce96002494dd4073f126c47b00be816"
+rev = "4720d3c9e989ef0d6e3d31e24eb5c07d7d486520"
 
 [[require]]
 name = "LeanDiracDerivation"
 git = "https://github.com/gpartin/LeanDiracDerivation.git"
-rev = "6e7df577034c353db8ec51e49c96cfb455f3147c"
+rev = "2f6c5c4ba171ca7acf96c89e79a9ff3a8f90a2d2"
 
 # The current parent supplies the owner library, including any transitive request for it.
 [[require]]
