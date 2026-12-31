@@ -14,8 +14,8 @@
     {
       "type": "git",
       "url": "https://github.com/gpartin/LeanLorentzInvariance.git",
-      "rev": "c601c757b6436322ff9881bc6328de253f3f510f",
-      "inputRev": "c601c757b6436322ff9881bc6328de253f3f510f",
+      "rev": "b484aa77e9b63ec933726576cd8821890541602f",
+      "inputRev": "b484aa77e9b63ec933726576cd8821890541602f",
       "subDir": null,
       "scope": "",
       "inherited": false,
@@ -50,8 +50,8 @@
     {
       "type": "git",
       "url": "https://github.com/gpartin/LeanGravityDerivation.git",
-      "rev": "bb55140f90c46d650bcb009d0a22b9cfbfe88d8e",
-      "inputRev": "bb55140f90c46d650bcb009d0a22b9cfbfe88d8e",
+      "rev": "4fc5cf89c0687e7eacaf38d5c24e7237914336ec",
+      "inputRev": "4fc5cf89c0687e7eacaf38d5c24e7237914336ec",
       "subDir": null,
       "scope": "",
       "inherited": true,
@@ -62,8 +62,8 @@
     {
       "type": "git",
       "url": "https://github.com/gpartin/LeanMaxwellDerivation.git",
-      "rev": "c468fc7dd05f2aa8104ee277f2e2d085b097ef99",
-      "inputRev": "c468fc7dd05f2aa8104ee277f2e2d085b097ef99",
+      "rev": "fbf44950579a604367eb020520e65dd03b62cf77",
+      "inputRev": "fbf44950579a604367eb020520e65dd03b62cf77",
       "subDir": null,
       "scope": "",
       "inherited": true,
