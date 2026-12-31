@@ -7,4 +7,5 @@ require mathlib from git
   "https://github.com/leanprover-community/mathlib4.git" @ "v4.37.0"
 
 @[default_target]
-lean_lib SchrodingerFormal
+lean_lib SchrodingerFormal where
+  allowNonModules := true
